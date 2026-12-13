@@ -1,0 +1,5 @@
+anthropic==2.20.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+imageio-ffmpeg==0.8.2
+pillow==13.0.0
